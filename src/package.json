@@ -1,0 +1,12 @@
+{
+  "name": "luauformatter",
+  "version": "1.0.1",
+  "description": "luamin: https://github.com/Herrtt/luamin.js or https://www.npmjs.com/package/lua-format",
+  "license": "ISC",
+  "author": "Herrtt",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
